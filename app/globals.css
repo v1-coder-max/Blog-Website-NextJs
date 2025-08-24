@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 0.75rem;
+}
+
+body { @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100; }
+a { @apply text-accent hover:underline; }
+.card { @apply border border-border/80 rounded-2xl p-6; }
+/* Buttons */
+.btn {
+  @apply inline-flex items-center rounded-lg px-4 py-2 border border-border/80;
+}
+
+/* Hover for non-primary buttons */
+.btn:hover {
+  @apply bg-slate-50 dark:bg-slate-900;
+}
+
+/* Primary button keeps accent BG on hover (no white flash) */
+.btn-primary {
+  @apply bg-accent text-white border-transparent;
+}
+.btn-primary:hover {
+  @apply opacity-90 bg-accent text-white;
+}
+
+.input { @apply w-full rounded-lg border border-border/80 bg-white dark:bg-slate-900 px-3 py-2; }
+.badge { @apply inline-flex items-center rounded-full border border-border/70 px-2.5 py-1 text-xs text-muted; }
+/* Typography & code inside posts */
+.prose pre, .prose code { @apply rounded-lg; }
+
+/* Code blocks */
+.prose pre {
+  @apply p-4 bg-slate-100 text-slate-800 border border-border/70
+         dark:bg-slate-900 dark:text-slate-100;
+}
+
+/* Inline code */
+.prose code {
+  @apply bg-slate-100 text-slate-800 px-1.5 py-0.5 border border-border/70
+         dark:bg-slate-900 dark:text-slate-100;
+}
+
+/* Minimal highlight.js theme (rehype-highlight) */
+.hljs { background: transparent; color: inherit; }
+.hljs-comment        { color: #64748b; }        /* slate-500 */
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal        { color: #1d4ed8; }        /* blue-700 */
+.hljs-string,
+.hljs-attr,
+.hljs-title          { color: #16a34a; }        /* green-600 */
+.hljs-number,
+.hljs-meta,
+.hljs-built_in       { color: #0d9488; }        /* teal-600 */
+
+
