@@ -4,8 +4,8 @@ import Link from "next/link";
 import ThemeToggle from "@/components/ThemeToggle";
 
 export const metadata = {
-  title: "Polished Markdown Blog",
-  description: "Next.js blog using GitHub repo as the DB (Markdown)."
+  title: "Thoughts by Vishal",
+  description: "Tech tutorials, Python tips, sports stories, and political insights — all in one place."
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
